@@ -3386,7 +3386,7 @@
       },
       "jobs": {
         "ats": null,
-        "detect_failed": "2026-12-17, no supported job system found – add the careers page URL",
+        "detect_failed": "2026-12-24, no supported job system found – add the careers page URL",
         "check": null
       },
       "sources": [],
